@@ -11,11 +11,11 @@ import { SampleService } from '../services/sample-service'
   templateUrl: './albums-home.html',
   styleUrl: './albums-home.scss'
 })
-export class Albums {
+export class AlbumsHome {
   sampleService: SampleService = inject(SampleService);
 
   albums: Album[] = [];
-  userMap: Map<string, User> = new Map();
+
 
   constructor() {
     this.sampleService
@@ -24,13 +24,14 @@ export class Albums {
         this.albums = albums;
 
       });
-
-    this.userMap = this.sampleService.userMap;
   }
 
 
   getUserName(userId: string): string {
-    return this.userMap.get(userId)?.name ?? 'Unknown';
+
+    console.log(this.sampleService.userMap);
+
+    return this.sampleService.userMap.get(userId)?.name ?? 'Unknown';
   }
 
 

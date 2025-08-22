@@ -1,4 +1,3 @@
-
 table {
   width: 100%;
 }
@@ -9,9 +8,16 @@ table {
   flex-wrap: wrap;
   gap: 16px;
   padding: 16px;
-  justify-content: flex-start; // or center, space-between, etc.
+  justify-content: flex-start; 
 
+//  background-color: #666666;  
 }
+
+
+.mat-elevation-z8 {
+  background-color: #e7e7e7;  
+}
+
 
 .example-card {
   width: 300px;

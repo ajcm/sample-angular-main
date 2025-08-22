@@ -12,11 +12,17 @@ export interface User {
 
 }
 
-
 export interface Photo {
   id: string;
   title: string;
   url: string;
   thumbnailUrl: string;
   albumId: string;
+}
+
+export interface Post {
+  id: number;
+  userId: number;
+  title: string;
+  body: string | null;
 }

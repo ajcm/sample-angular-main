@@ -19,18 +19,15 @@ export class AlbumDetails {
 
   albumId: string | null;
   album: Album | null = null
-  photos: Photo[] = []; // Replace 'any' with the appropriate type if known
+
+  photos: Photo[] = [];
+  photo: Photo | null = null
+
 
   constructor() {
     this.albumId = this.route.snapshot.params['id'];
 
     if (this.albumId != null) {
-
-
-       console.log(this.albumId)
-
-      console.log(this.sampleService.albumsMap)
-
       this.album = this.sampleService.albumsMap.get(this.albumId) ?? null;
 
       this.sampleService
@@ -42,5 +39,10 @@ export class AlbumDetails {
 
     }// albumId
   }
+
+
+  selectPhoto(selected: Photo | null): void {
+  this.photo = selected;
+}
 
 }
