@@ -1,0 +1,35 @@
+<h3 class="album-title">Album: {{album? album.title : 'Unknown'}}</h3>
+
+
+<section>
+
+    <div class="card-container">
+
+        @for(pp of photos; track $index) {
+        <mat-card class="example-card" appearance="outlined">
+   
+            <img mat-card-image src="https://picsum.photos/200/300" alt="Photo">
+            <mat-card-content>
+                <p>
+                  {{pp.title}}
+                </p>
+            </mat-card-content>
+            <!-- <mat-card-actions>
+                <button matButton>LIKE</button>
+                <button matButton>SHARE</button>
+            </mat-card-actions> -->
+        </mat-card>
+        }
+    </div>
+
+
+</section>
+
+
+<!-- @for(p of photos; track $index) {
+
+<p>{{$index}}{{ p.title }}</p>
+
+} -->
+
+<a mat-button [routerLink]="['/albums']">Back to Albums</a>

@@ -1,0 +1,22 @@
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px;
+    justify-content: flex-start; // or center, space-between, etc.
+
+}
+
+.example-card {
+    width: 300px;
+    flex: 0 0 auto;
+    background-color: #e4e4e4;
+    max-width: 200px;
+}
+
+.album-title {
+    background-color: #746e6e; // silver/gray
+    padding: 8px 16px;
+    border-radius: 4px;
+    color: #000; // black text
+}

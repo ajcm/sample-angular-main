@@ -1,0 +1,74 @@
+:host {
+  --content-padding: 10px;
+}
+header {
+  display: block;
+  height: 60px;
+  padding: var(--content-padding);
+  box-shadow: 0px 5px 25px var(--shadow-color);
+}
+.content {
+  padding: var(--content-padding);
+  // background-color: #424242; // dark grey (you can also try #757575 or #9e9e9e)
+  color: #000000;
+}
+
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+.custom-toolbar {
+  background-color: #000; // black background
+  color: #fff;            // white text
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+a[mat-button] {
+  color: #fff;
+  text-decoration: none;
+}
+
+
+.left-links {
+  display: flex;
+  gap: 12px;
+
+  //  font-weight: normal;       // remove bold
+  text-transform: none;      // remove uppercase
+  font-size: 16px;           // optional: body font size
+}
+
+
+body {
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+:root {
+  --primary-color: #605DC8;
+  --secondary-color: #8B89E6;
+  --accent-color: #e8e7fa;
+  --shadow-color: #E8E8E8;
+}
+
+button.primary {
+  padding: 10px;
+  border: solid 1px var(--primary-color);
+  background: var(--primary-color);
+  color: white;
+  border-radius: 8px;
+}
+
+
+
+a.mat-button {
+  font-weight: normal;       // remove bold
+  text-transform: none;      // remove uppercase
+  font-size: 14px;           // optional: body font size
+  padding: 0;                // optional: remove button padding
+  min-width: unset;          // remove material min-width
+  line-height: normal;       // fix line height
+  color: inherit;            // match surrounding text color
+}
